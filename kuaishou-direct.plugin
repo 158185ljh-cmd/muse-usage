@@ -1,0 +1,14 @@
+#!name=快手直连
+#!desc=快手全部走直连，不走新加坡节点
+[Rule]
+DOMAIN-SUFFIX,kuaishou.com,DIRECT
+DOMAIN-SUFFIX,kuaishou.cn,DIRECT
+DOMAIN-SUFFIX,gifshow.com,DIRECT
+DOMAIN-SUFFIX,ksapisrv.com,DIRECT
+DOMAIN-SUFFIX,yximgs.com,DIRECT
+DOMAIN-SUFFIX,kwimgs.com,DIRECT
+DOMAIN-SUFFIX,kuaishouzt.com,DIRECT
+DOMAIN-SUFFIX,ks-live.com,DIRECT
+DOMAIN-SUFFIX,kspkg.com,DIRECT
+DOMAIN-KEYWORD,kuaishou,DIRECT
+DOMAIN-KEYWORD,gifshow,DIRECT
