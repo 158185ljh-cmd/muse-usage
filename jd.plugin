@@ -1,0 +1,6 @@
+#!name=京东Cookie抓取
+#!desc=抓取pt_key/pt_pin到BoxJS jd_cookie
+[Script]
+http-request ^https?:\/\/api\.m\.jd\.com\/ script-path=https://raw.githubusercontent.com/158185ljh-cmd/muse-usage/main/jd_cookie.js, tag=京东Cookie, requires-body=false
+[MITM]
+hostname = api.m.jd.com
