@@ -1,0 +1,13 @@
+#!name=最佳东方开屏去广告
+#!desc=只拦截开屏广告SDK域名，不改接口，不用MITM。装后杀掉最佳东方重开几次，缓存开屏消失。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/5d/1e/e45d1e54-89af-f287-9c0b-d5b5e1c2dbdc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg
+[Rule]
+DOMAIN-KEYWORD,pangolin-sdk-toutiao,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,open.e.kuaishou.com,REJECT
+DOMAIN,open.e.kuaishou.cn,REJECT
+DOMAIN-SUFFIX,adukwai.com,REJECT
+DOMAIN-SUFFIX,adkwai.com,REJECT
+DOMAIN,adservice.sigmob.cn,REJECT
+DOMAIN-SUFFIX,mobads.baidu.com,REJECT
