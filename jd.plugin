@@ -1,5 +1,6 @@
 #!name=京东Cookie抓取
 #!desc=抓取pt_key/pt_pin到BoxJS jd_cookie
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/22/0b/aa220b2c-8222-cce8-2101-b743dcf9cda2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.jpg
 [Script]
 http-request ^https?:\/\/api\.m\.jd\.com\/ script-path=https://raw.githubusercontent.com/158185ljh-cmd/muse-usage/main/jd_cookie.js, tag=京东Cookie, requires-body=false
 [MITM]
