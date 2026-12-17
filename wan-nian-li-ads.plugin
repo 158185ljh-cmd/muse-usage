@@ -1,0 +1,25 @@
+#!name=中华万年历去广告
+#!desc=按可莉插件公开数据重做：拦截开屏/弹窗/天气页广告位，含穿山甲/优量汇广告SDK域名。需开MITM并信任证书，装后杀掉万年历重开。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/18/74/191874d0-8d75-87f0-e9a1-63f2a52e4b44/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/1024x1024bb.jpg
+[Rule]
+DOMAIN,sdk.ad.sfys365.com,REJECT
+DOMAIN-SUFFIX,ad.365rili.com,REJECT
+DOMAIN,log-dmp.suishenyun.cn,REJECT
+DOMAIN,client-dmp.suishenyun.cn,REJECT
+DOMAIN,pc.suishenyun.net,REJECT
+DOMAIN-SUFFIX,lkme.cc,REJECT
+DOMAIN,api.freed.so,REJECT
+DOMAIN,marketing.etouch.cn,REJECT
+DOMAIN-KEYWORD,api-access.pangolin-sdk-toutiao,REJECT
+DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao,REJECT
+DOMAIN,gromore.pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,adservice.sigmob.cn,REJECT
+DOMAIN,open.e.kuaishou.com,REJECT
+DOMAIN,open.e.kuaishou.cn,REJECT
+[Rewrite]
+request if ${url} ~= /^https?:\/\/(v0-)?client-lz\.rili\.cn\/lizhi\/api\/.*(ad|banner|splash|popup|feed|live|promot)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/pc\.suishenyun\.net\//i then reject_dict(200)
+[MITM]
+hostname = v0-client-lz.rili.cn, client-lz.rili.cn
