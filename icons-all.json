@@ -1,6 +1,6 @@
 {
   "name": "li的插件图标集",
-  "description": "插件原始图标合集，共38个，尽量1024高清，更新日期：2026-12-17",
+  "description": "插件原始图标合集，共39个，尽量1024高清，更新日期：2026-12-17",
   "icons": [
     {
       "name": "两步路vip",
@@ -153,6 +153,10 @@
     {
       "name": "喜马拉雅",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/02/68/b40268df-ab7d-8a16-b13a-b1d356c3f067/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "name": "Fake",
+      "url": "https://avatars.githubusercontent.com/u/116851128?v=4&s=1024"
     }
   ]
 }
